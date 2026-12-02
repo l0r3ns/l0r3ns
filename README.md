@@ -4,12 +4,10 @@
 
 <em>"Transformando ideas en código limpio y funcional."</em>
 
-</div>
-🧑‍💻 Sobre mí
-🔭 Apasionado por el desarrollo de software y por entender cómo funcionan las cosas por dentro.
-💻 Me enfoco en aprender y construir soluciones eficientes y fáciles de mantener.
-🌱 Cada día intento mejorar mis habilidades técnicas, un proyecto a la vez.
-<!-- Puedes añadir más líneas con tu información real, por ejemplo: - 📚 Actualmente aprendiendo: ... - 🚀 Trabajando en: ... - 💬 Pregúntame sobre: ... -->
-🛠️ Tecnologías y herramientas
-<p align="center"> <img src="https://skillicons.dev/icons?i=java,python,html,mysql,git,github" alt="Java, Python, HTML, MySQL, Git y GitHub" /> </p>
-<!-- ## 📫 Contacto <p align="center"> <a href="https://www.linkedin.com/in/TU_USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:tu@correo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p> --- --> <p align="center"> <img src="https://komarev.com/ghpvc/?username=l0r3ns&label=Visitas&color=4493F8&style=flat" alt="Contador de visitas" /> </p> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4493F8,100:8957E5&height=120&section=footer" width="100%" alt="" />
+</div> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4493F8,100:8957E5&height=3" width="100%" alt="" /> <h2 align="center">🧑‍💻 Sobre mí</h2> <table align="center"> <tr> <td align="center"> <h3>🔭 Pasión</h3> <p>Me apasiona el desarrollo de software y entender cómo funcionan las cosas por dentro.</p> </td> <td align="center"> <h3>💻 Enfoque</h3> <p>Construyo soluciones eficientes y fáciles de mantener.</p> </td> <td align="center"> <h3>🌱 Crecimiento</h3> <p>Mejoro mis habilidades técnicas cada día, un proyecto a la vez.</p> </td> </tr> </table> <!-- Puedes añadir más información real, por ejemplo: - 📚 Actualmente aprendiendo: ... - 🚀 Trabajando en: ... - 💬 Pregúntame sobre: ... --> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4493F8,100:8957E5&height=3" width="100%" alt="" /> <h2 align="center">⚙️ Mi forma de trabajar</h2>
+repetir
+💡 Idea
+💻 Código
+🧪 Pruebas
+✨ Mejora
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4493F8,100:8957E5&height=3" width="100%" alt="" /> <h2 align="center">🛠️ Tecnologías y herramientas</h2> <p align="center"> <img src="https://skillicons.dev/icons?i=java,python,html,mysql,git,github" alt="Java, Python, HTML, MySQL, Git y GitHub" /> </p> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4493F8,100:8957E5&height=3" width="100%" alt="" /> <!-- <h2 align="center">📫 Contacto</h2> <p align="center"> <a href="https://www.linkedin.com/in/TU_USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:tu@correo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4493F8,100:8957E5&height=3" width="100%" alt="" /> --> <p align="center"> <img src="https://komarev.com/ghpvc/?username=l0r3ns&label=Visitas&color=4493F8&style=flat" alt="Contador de visitas" /> </p> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4493F8,100:8957E5&height=140&section=footer&text=Gracias%20por%20visitar&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" alt="Gracias por visitar" />
